@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/dnlbck/Jellyfin.Plugin.Retrostretch/main/icon.png",
     "versions": [
       {
+        "version": "2.0.1.2",
+        "changelog": "See https://github.com/dnlbck/Jellyfin.Plugin.Retrostretch/releases/tag/v2.0.1.2",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/dnlbck/Jellyfin.Plugin.Retrostretch/releases/download/v2.0.1.2/Jellyfin.Plugin.RetroStretch-v2.0.1.2.zip",
+        "checksum": "c136aee092f178e6447d2c627efb52d5",
+        "timestamp": "2026-12-02T18:27:07Z"
+      },
+      {
         "version": "2.0.1.1",
         "changelog": "See https://github.com/dnlbck/Jellyfin.Plugin.Retrostretch/releases/tag/v2.0.1.1",
         "targetAbi": "12.0.0.0",
