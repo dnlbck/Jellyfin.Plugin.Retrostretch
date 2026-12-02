@@ -23,12 +23,22 @@
             </p>
         </div>
 
-        <div class="inputContainer" style="margin-bottom: 12px;">
-            <label class="inputLabel inputLabelUnfocused" for="retroForceTranscode" style="margin-right: 8px;">
-                Force transcode on matched devices
+        <!-- emby-checkbox MUST sit inside a <label>, followed by a <span> holding
+             its text. The element hides the <input> itself, styles its PARENT
+             as the clickable row, and its "checked" CSS only matches when
+             input + span + outline are adjacent siblings. Give it any other
+             shape and the box is unclickable and never shows a tick.
+             Jellyfin also pins the label row to 2.35em tall, so let it grow —
+             otherwise a label that wraps on a narrow phone runs into the
+             description below. -->
+        <div class="checkboxContainer checkboxContainer-withDescription"
+             style="margin-bottom: 12px;">
+            <label style="height: auto; min-height: 2.35em;">
+                <input id="retroForceTranscode" type="checkbox" is="emby-checkbox" />
+                <span>Force transcode on matched devices</span>
             </label>
-            <input id="retroForceTranscode" type="checkbox" is="emby-checkbox" />
-            <div class="fieldDescription" style="color: #888; font-size: 0.85em;">
+            <div class="fieldDescription checkboxFieldDescription"
+                 style="color: #888; font-size: 0.85em;">
                 Override Jellyfin's playback negotiation to disable direct play
                 and direct stream / remux for any session matching the
                 identifiers below. Required to make the stretch fire reliably —

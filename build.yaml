@@ -1,7 +1,7 @@
 ---
 name: "Retro Stretch"
 guid: "b8e3f2c1-4d5a-4f3a-8d2e-7a9b1c3d5e8f"
-version: "2.0.1.1"
+version: "2.0.1.2"
 targetAbi: "12.0.0.0"
 framework: "net10.0"
 overview: "Stretch 4:3 sources to 16:9 for HDMI-to-RCA + CRT setups."
@@ -16,6 +16,11 @@ owner: "Oscar's Couch"
 artifacts:
   - "Jellyfin.Plugin.RetroStretch.dll"
 changelog: |-
+  - Fixed the "Force transcode on matched devices" checkbox on the settings
+    page: it was laid out in a shape Jellyfin's checkbox component does not
+    support, so the label and description were stacked over the box (worst
+    on phones), the box could not be clicked and it never showed a tick.
+    The option is on by default and now shows its real state.
   - Fixed settings page: config load/save called the API with the plugin
     name instead of its GUID, so fields came up blank and Save failed.
   - Removed the "Enabled" master toggle — use the plugin's Activate/Deactivate
